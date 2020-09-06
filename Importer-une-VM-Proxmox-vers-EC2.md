@@ -37,6 +37,9 @@ Doc AWS : https://docs.aws.amazon.com/vm-import/latest/userguide/vmimport-image-
 
 ![](https://i.imgur.com/opK1mte.png)
 
+## Créer un bucket S3
+Notre bucket: epivmimg
+![](https://i.imgur.com/j70lBLG.png)
 
 ## Créer un role IAM “vmimport”
 
@@ -106,12 +109,6 @@ Doc AWS: https://docs.aws.amazon.com/vm-import/latest/userguide/vmie_prereqs.htm
    ]
 }
 ```
-
-
-
-## Créer un bucket S3
-Notre bucket: epivmimg
-![](https://i.imgur.com/j70lBLG.png)
 
 ## Upload l’image disque sur S3
 
